@@ -6,3 +6,4 @@
 - 2025-09-24: update contract compiler
 - 2025-09-24: add CI workflow
 - 2025-10-04: fix nonce handling in mint
+- 2025-10-04: wire up wallet connect
