@@ -5,3 +5,4 @@
 - 2025-09-21: clean up unused imports
 - 2025-09-24: update contract compiler
 - 2025-09-24: add CI workflow
+- 2025-10-04: fix nonce handling in mint
