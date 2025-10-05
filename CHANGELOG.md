@@ -7,3 +7,4 @@
 - 2025-09-24: add CI workflow
 - 2025-10-04: fix nonce handling in mint
 - 2025-10-04: wire up wallet connect
+- 2025-10-05: update license headers
