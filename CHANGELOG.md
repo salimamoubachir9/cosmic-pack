@@ -8,3 +8,4 @@
 - 2025-10-04: fix nonce handling in mint
 - 2025-10-04: wire up wallet connect
 - 2025-10-05: update license headers
+- 2025-10-07: refactor contract for gas efficiency
