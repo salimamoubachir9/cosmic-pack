@@ -11,3 +11,4 @@
 - 2025-10-07: refactor contract for gas efficiency
 - 2025-10-08: fix nonce handling in mint
 - 2025-10-08: fix mint logic edge case
+- 2025-10-09: add collection config
